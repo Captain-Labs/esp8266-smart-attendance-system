@@ -8,11 +8,13 @@ Developed & Maintained by **[Captain-Labs](https://github.com/Captain-Labs)** un
 
 ## 🎥 Full Video Guide
 
-This project includes a comprehensive, step-by-step 1080p video guide demonstrating **Fingerprint Enrollment**, **Live Attendance Check-IN / Check-OUT**, **Anti-Passback Guards**, and **Google Sheets Cloud Syncing**:
+Click the play banner below to watch the full 1080p video demonstration showing **Fingerprint Enrollment**, **Live Attendance Check-IN / Check-OUT**, **Anti-Passback Guards**, and **Google Sheets Cloud Syncing**:
 
 <div align="center">
-  <video src="./demo.mp4" width="100%" controls poster="" style="max-width:800px; border-radius:12px;"></video>
-  <p><em>🎥 Full Video Demonstration: Fingerprint Enrollment &amp; Attendance Check-In / Check-Out Log Sync</em></p>
+  <a href="https://github.com/Captain-Labs/esp8266-smart-attendance-system/blob/main/demo.mp4">
+    <img src="./assets/video_poster.png" alt="Watch Full Demo Video" width="100%" style="max-width:800px; border-radius:12px;">
+  </a>
+  <p><em>▶️ <strong>Click the banner above to watch the full 1080p demo video (demo.mp4) on GitHub</strong></em></p>
 </div>
 
 ---

@@ -1,0 +1,15 @@
+# Build artifacts
+.pio/
+build/
+*.bin
+*.elf
+*.hex
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Secrets & Local Configs
+config.bin
+*.local.json
+secrets.h

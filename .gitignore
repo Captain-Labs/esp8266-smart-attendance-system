@@ -5,6 +5,11 @@ build/
 *.elf
 *.hex
 
+# Large Media Files (hosted on YouTube)
+*.mp4
+*.mov
+*.avi
+
 # OS files
 .DS_Store
 Thumbs.db
